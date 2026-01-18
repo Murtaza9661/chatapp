@@ -16,4 +16,6 @@ app.use(userRoutes);
 app.use(conversationRoutes);
 app.use(messageRoutes);
 
+app.get("/", (request, response) => response.send("Welcome to my chat-app"));
+
 module.exports = app;
